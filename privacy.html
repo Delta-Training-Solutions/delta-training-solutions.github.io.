@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Delta VBT</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #059669;
+      --callout-bg: #ecfdf5;
+      --callout-border: #a7f3d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #34d399;
+        --callout-bg: #052e23;
+        --callout-border: #065f46;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 24px 16px 56px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    a { color: var(--accent); }
+    h1 { margin: 0 0 6px; font-size: 1.85rem; line-height: 1.25; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 22px; }
+    .callout {
+      background: var(--callout-bg);
+      border: 1px solid var(--callout-border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 18px 0 24px;
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.22rem;
+      padding-top: 6px;
+    }
+    h3 { margin: 16px 0 6px; font-size: 1.02rem; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="index.html">&larr; Legal Home</a>
+      <a href="terms.html">Terms &amp; Conditions / Legal Notice</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Application:</strong> Delta VBT (<code>com.deltavbt.app</code>)<br>
+      <strong>Effective Date / Last Updated:</strong> December 7, 2026
+    </p>
+
+    <div class="callout">
+      <strong>Summary:</strong> Delta VBT is a <strong>100% offline application</strong>. It does not request internet permission, does not connect to external servers, contains no advertisements or analytics SDKs, and never collects, transmits, or sells your personal data. All data remains strictly on your device unless you explicitly choose to share a report or export a backup.
+    </div>
+
+    <h2>1. Data Controller &amp; Contact Information</h2>
+    <p>
+      The entity responsible for the <strong>Delta VBT</strong> mobile application is
+      <strong>Delta Training Solutions (operated by Gerardo Samuel Pimentel Camacho)</strong>,
+      based in the Bolivarian Republic of Venezuela.
+    </p>
+    <p>
+      For any privacy questions or requests regarding this policy, contact:
+      <a href="mailto:deltavbt@gmail.com">deltavbt@gmail.com</a>.
+    </p>
+
+    <h2>2. 100% Offline Architecture (Zero External Data Collection)</h2>
+    <p>
+      Delta VBT is engineered to run completely offline on your Android device:
+    </p>
+    <ul>
+      <li><strong>No internet access:</strong> The application does not declare the Android <code>INTERNET</code> permission and does not transmit data over Wi-Fi or mobile networks.</li>
+      <li><strong>No accounts or cloud servers:</strong> No registration, login, or cloud synchronization is required or used.</li>
+      <li><strong>No third-party tracking:</strong> Delta VBT does not integrate Firebase, Google Analytics, Crashlytics, advertising networks, cookies, or payment gateways.</li>
+    </ul>
+
+    <h2>3. Data Stored Locally on Your Device &amp; How It Is Obtained</h2>
+    <p>
+      All information handled by Delta VBT is entered directly by you (the coach or user) or generated locally on your device during training evaluations:
+    </p>
+    <ul>
+      <li><strong>Athlete profiles (local Room SQLite database):</strong> Athlete name, optional birth date, optional body weight (kg) and height (cm), and optional profile avatar image (stored internally as a cropped 256&times;256 JPEG in private app storage).</li>
+      <li><strong>Performance &amp; training records (local Room SQLite database):</strong> Velocity-Based Training (VBT) velocity metrics, load-velocity profiles, one-repetition maximum (1RM) calculations (Epley/Brzycki), vertical jump height/power metrics, fatigue indicators, mesocycle plans, exercise catalogs, and workout logs.</li>
+      <li><strong>Temporary video &amp; capture files (local app cache):</strong> Videos recorded for bar-path tracking or jump analysis and temporary camera photo captures are stored only in private app cache on your device.</li>
+      <li><strong>Temporary PDF reports (local app cache):</strong> Generated evaluation and workout PDFs are stored temporarily in private app cache until you delete or share them.</li>
+      <li><strong>App preferences (private <code>SharedPreferences</code>):</strong> Selected app language, custom coach evaluation templates, and local interface/display settings.</li>
+    </ul>
+
+    <h2>4. Device Permissions</h2>
+    <p>Delta VBT requests only the hardware permissions required for video and image capture:</p>
+    <ul>
+      <li><strong><code>CAMERA</code>:</strong> Used to record training videos for on-device VBT barbell tracking and vertical jump analysis (processed locally with CameraX, Media3, and OpenCV), and to capture optional athlete profile photos.</li>
+      <li><strong><code>RECORD_AUDIO</code>:</strong> Requested alongside <code>CAMERA</code> when recording training videos via Android CameraX. Audio is stored strictly inside the local temporary video file on your device and is never analyzed, extracted, or transmitted externally.</li>
+    </ul>
+
+    <h2>5. Purpose, Legal Basis &amp; Coach Responsibility</h2>
+    <p>
+      Data entered into Delta VBT is processed locally on your device solely to provide offline sports performance tracking, biomechanical calculations, workout planning, PDF report generation, and manual local backups at your request (performance of the application's core functionality at the user's direction).
+    </p>
+    <p>
+      <strong>Notice for Coaches &amp; Trainers:</strong> If you use Delta VBT to record profiles, measurements, or videos of third-party athletes—including minors—you act as an independent data controller for that data on your device. You are responsible for ensuring you have an appropriate legal basis and, where required by applicable law, informed consent from each athlete (or from a parent or legal guardian for minors) before entering or storing their information.
+    </p>
+
+    <h2>6. Third-Party Sharing &amp; User-Initiated Exports</h2>
+    <p>
+      Delta Training Solutions (operated by Gerardo Samuel Pimentel Camacho) does not receive, access, sell, rent, or share your data with any third party. Data leaves the application sandbox <strong>only when you explicitly trigger an export or share action</strong>:
+    </p>
+    <ul>
+      <li><strong>PDF Reports:</strong> Shared exclusively via Android's native share sheet (<code>FileProvider</code>) to the app or recipient you choose.</li>
+      <li><strong>Manual JSON Backups:</strong> Exported to or imported from a location you select via Android's Storage Access Framework (SAF). Exported <code>.json</code> backup files contain your database records, preferences, and Base64-encoded athlete avatars in <strong>plain text (unencrypted by the app)</strong>. Once exported, you are solely responsible for safeguarding those files.</li>
+    </ul>
+
+    <h2>7. Data Retention &amp; Security Measures</h2>
+    <ul>
+      <li><strong>Retention:</strong> Data remains on your device strictly for as long as you choose to keep it. Because there is no cloud storage, Delta Training Solutions retains zero copies of your data.</li>
+      <li><strong>Built-in safeguards:</strong> Android cloud auto-backup is disabled (<code>android:allowBackup="false"</code>), and internal databases, avatars, and preferences are stored within Android's private app sandbox.</li>
+      <li><strong>Device security:</strong> You are responsible for protecting your physical device (e.g., screen lock, biometrics, full-disk encryption) and any PDF or JSON files you export outside the app.</li>
+    </ul>
+
+    <h2>8. Your Rights &amp; Data Deletion</h2>
+    <p>
+      Because you hold direct physical control over all data on your device, you can exercise your rights immediately at any time without waiting for external support:
+    </p>
+    <ul>
+      <li><strong>Access &amp; Rectification:</strong> View or edit athlete profiles, evaluations, and training plans directly inside the app, or export your full dataset in JSON format.</li>
+      <li><strong>Deletion:</strong> Permanently delete an individual athlete (which deletes their profile along with all associated VBT evaluations, jump records, 1RM records, and training plans), delete individual sessions, or wipe all local data via Android Settings (&ldquo;Clear storage&rdquo;) or by uninstalling the app.</li>
+    </ul>
+
+    <h2>9. Regional Privacy Notices (GDPR, LGPD &amp; CCPA/CPRA)</h2>
+    <p>
+      Delta VBT is designed to satisfy global privacy-by-default principles across jurisdictions:
+    </p>
+    <ul>
+      <li><strong>GDPR (European Economic Area &amp; UK):</strong> Delta Training Solutions (operated by Gerardo Samuel Pimentel Camacho) does not collect, process on external servers, or transfer personal data outside your device. Users maintain full local control over access, portability (JSON export), rectification, and erasure.</li>
+      <li><strong>LGPD (Brazil — Law No. 13.709/2018):</strong> No personal or biometric data is transmitted to external servers or shared with third parties; all processing takes place strictly offline under the user's direct control.</li>
+      <li><strong>CCPA / CPRA (California, USA):</strong> We do not collect, &ldquo;sell,&rdquo; or &ldquo;share&rdquo; (for cross-context behavioral advertising) personal information of any user, including minors, because the app operates 100% offline.</li>
+    </ul>
+
+    <h2>10. Changes to This Privacy Policy</h2>
+    <p>
+      If a future version of Delta VBT introduces optional online or cloud features, this Privacy Policy will be updated prior to release with a new Effective Date. You can always review the latest version on this page or contact <a href="mailto:deltavbt@gmail.com">deltavbt@gmail.com</a>.
+    </p>
+
+    <footer>
+      <p>
+        <strong>Legal Review Notice:</strong> This Privacy Policy accurately reflects the audited behavior of Delta VBT (<code>com.deltavbt.app</code>) as of the Effective Date. Have a qualified legal professional validate this document if you require formal jurisdiction-specific legal certification.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
